@@ -2,9 +2,20 @@
 ---
 Schema for PostgreSQL using Sequelize ORM.
 
-![diagram](./resources/diagram.png)
+Relations:
+---
+- Users have many questions
+- Users have many answers
+- Questions have many answers
+- Questions have one User
+- Question has rating (Upvote/downvote)
+- Answers have one User
+- Answers have one question
+- Answers have rating (Upvote/downvote)
 
 The database diagram was made using [Quickdatabasediagrams.com](https://app.quickdatabasediagrams.com/)
+
+![diagram](./resources/diagram.png)
 
 Users
 ---
