@@ -11,14 +11,25 @@ New account creation: login and guest/demo login
 Ask questions:
 ---
 - Users can ask questions when they are logged in
+- Dedicated page to *all* questions
+- Question displays username of User who asked the question
+- Question page
+    - Has answers to those question
 
 Answer questions:
 ---
 - Users can answer questions
+- Answer displays username of User who asnwered the question
 
 Upvote/Downvote Answers:
 ---
 - Users can upvote/downvote answers from other users
+- Page sorted by Upvote/Downvote
+
+Bonus -> Filter/Search Questions:
+---
+- Filter through questions based on parameter
+- Search through questions
 
 Bonus -> User Profiles:
 ---
